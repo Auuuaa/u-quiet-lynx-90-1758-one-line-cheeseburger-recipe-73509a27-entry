@@ -8,6 +8,10 @@ One line, one cheeseburger — steamed bun, smashed patty, melted cheese, and th
 
 > Drive-thru magic: steam bun 20s, smash 2oz beef thin, sear 60s/side, salt, melt American cheese, add pickle, fine onion, mustard+ketchup; wrap 1min, devour.
 
+## Why it works
+
+Steaming the bun for 20 seconds makes it soft and warm so it hugs the filling instead of tearing or going soggy. Smashing the beef thin maximises the seared, crispy edges while keeping the cook fast, and the cheese melts right into those edges. Wrapping it for a minute traps the heat and steam, melding cheese, pickle, onion, and sauce into that unmistakable drive-thru bite.
+
 ## Run
 
 ```sh
